@@ -15,7 +15,6 @@ query Profile($login: String!, $from: DateTime!, $to: DateTime!) {
     createdAt
     repositories(privacy: PUBLIC, ownerAffiliations: [OWNER]) { totalCount }
     contributionsCollection(from: $from, to: $to) {
-      totalCommitContributions
       totalPullRequestContributions
       totalPullRequestReviewContributions
       contributionCalendar {
@@ -106,7 +105,6 @@ def fetch_metrics(token, login, now):
         )),
         ("Contributions", rolling_total),
         ("Active days", sum(entry["contributionCount"] > 0 for entry in daily.values())),
-        ("Commit contributions", activity["totalCommitContributions"]),
         ("Pull requests", activity["totalPullRequestContributions"]),
         ("PR reviews", activity["totalPullRequestReviewContributions"]),
         ("Public repositories", profile["repositories"]["totalCount"]),
