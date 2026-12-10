@@ -1,9 +1,5 @@
 <img src="./assets/camelo-title.png" alt="Camelo, Senior Software Engineer" width="960">
 
-[Portfolio](https://www.joaocamelo.com/) · [LinkedIn](https://www.linkedin.com/in/joaorafaelcamelo/)
-
-## About
-
 I build financial systems at Nubank. I’m drawn to work where a small change makes a recurring task easier, like turning a manual on-call process into a command. I started in Android AOSP before moving into backend engineering.
 
 ## Selected work
@@ -18,8 +14,6 @@ I build financial systems at Nubank. I’m drawn to work where a small change ma
 
 - [Calculated Risk](https://github.com/jrcamelo/Calculated-Risk-Discord-Bot) helps Discord communities run games of Risk.
 - [Who Is Watching?](https://github.com/jrcamelo/Who-is-Watching-Discord-Bot) connects Discord users with their AniList accounts.
-
-## GitHub activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
