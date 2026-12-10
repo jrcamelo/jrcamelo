@@ -86,7 +86,7 @@ def fetch_metrics(token, login, now):
         yearly_fields.append(
             f'y{year}: contributionsCollection(from: "{github_time(start)}", '
             f'to: "{github_time(end)}") {{ totalCommitContributions '
-            'contributionCalendar { totalContributions } }'
+            'restrictedContributionsCount contributionCalendar { totalContributions } }'
         )
     history_query = "query History($login: String!) { user(login: $login) { "
     history_query += "\n".join(yearly_fields) + " } }"
@@ -108,12 +108,13 @@ def fetch_metrics(token, login, now):
         ("Pull requests", activity["totalPullRequestContributions"]),
         ("PR reviews", activity["totalPullRequestReviewContributions"]),
         ("Public repositories", profile["repositories"]["totalCount"]),
-        ("Member since", str(created.year)),
     ]
+    # GitHub anonymizes restricted activity without a per-type breakdown.
+    # Keep years that can reach the cutoff when that activity is included.
     shown_years = {
         year: entry["contributionCalendar"]["totalContributions"]
         for year, entry in yearly.items()
-        if entry["totalCommitContributions"] >= MIN_YEARLY_COMMITS
+        if entry["totalCommitContributions"] + entry["restrictedContributionsCount"] >= MIN_YEARLY_COMMITS
     }
     return [(caption, value) for caption, value in stats if value != 0], daily, shown_years
 
@@ -158,7 +159,7 @@ def render(stats, daily, yearly, today, theme):
         width = (896 - 8 * (row_size - 1)) / row_size
         x, y = 32 + (width + 8) * column, 93 + 70 * row
         rect(x, y, width, 62, tile, 8)
-        label(x + 14, y + 28, f"{value:,}" if isinstance(value, int) else value, 22, ink, 700)
+        label(x + 14, y + 28, f"{value:,}", 22, ink, 700)
         label(x + 14, y + 49, caption, 13)
 
     label(32, 257 + offset_y, "Contribution calendar", 17, ink, 650)
@@ -178,8 +179,7 @@ def render(stats, daily, yearly, today, theme):
                  heat[LEVELS.index(entry["contributionLevel"])], 2)
 
     if yearly:
-        label(32, 400 + offset_y,
-              f"Contributions by calendar year · {MIN_YEARLY_COMMITS}+ commits", 17, ink, 650)
+        label(32, 400 + offset_y, "Contributions by calendar year", 17, ink, 650)
     peak = max(yearly.values(), default=1)
     for i, (year, total) in enumerate(yearly.items()):
         row, column = divmod(i, 10)

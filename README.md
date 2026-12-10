@@ -1,4 +1,4 @@
-<img src="./assets/camelo-title.png" alt="Camelo, Backend Software Engineer" width="960">
+<img src="./assets/camelo-title.png" alt="Camelo, Senior Software Engineer" width="960">
 
 [Portfolio](https://www.joaocamelo.com/) · [LinkedIn](https://www.linkedin.com/in/joaorafaelcamelo/)
 
