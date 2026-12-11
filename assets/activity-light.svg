@@ -19,7 +19,6 @@
 <text x="724.0" y="121" font-size="22" fill="#172b3d" font-weight="700" text-anchor="start">22</text>
 <text x="724.0" y="142" font-size="13" fill="#4c6275" font-weight="400" text-anchor="start">Public repositories</text>
 <text x="32" y="187" font-size="17" fill="#172b3d" font-weight="650" text-anchor="start">Contribution calendar</text>
-<rect x="32" y="271" width="13" height="10" rx="2" fill="#e6eef4" stroke="none"/>
 <rect x="32" y="284" width="13" height="10" rx="2" fill="#b6e7e0" stroke="none"/>
 <rect x="32" y="297" width="13" height="10" rx="2" fill="#b6e7e0" stroke="none"/>
 <rect x="49" y="219" width="13" height="10" rx="2" fill="#b6e7e0" stroke="none"/>
@@ -396,6 +395,7 @@
 <rect x="916" y="245" width="13" height="10" rx="2" fill="#b6e7e0" stroke="none"/>
 <rect x="916" y="258" width="13" height="10" rx="2" fill="#b6e7e0" stroke="none"/>
 <rect x="916" y="271" width="13" height="10" rx="2" fill="#73cbbe" stroke="none"/>
+<rect x="916" y="284" width="13" height="10" rx="2" fill="#e6eef4" stroke="none"/>
 <text x="32" y="330" font-size="17" fill="#172b3d" font-weight="650" text-anchor="start">Contributions by calendar year</text>
 <text x="77" y="383.2" font-size="11" fill="#172b3d" font-weight="600" text-anchor="middle">365</text>
 <rect x="56" y="388.2" width="42" height="20.8" rx="2" fill="#087d70" stroke="none"/>
