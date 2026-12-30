@@ -10,10 +10,10 @@
 <text x="46.0" y="121" font-size="22" fill="#172b3d" font-weight="700" text-anchor="start">3,650</text>
 <text x="46.0" y="142" font-size="13" fill="#4c6275" font-weight="400" text-anchor="start">Lifetime contributions</text>
 <rect x="258.0" y="93" width="218.0" height="62" rx="8" fill="#f2f6fa" stroke="none"/>
-<text x="272.0" y="121" font-size="22" fill="#172b3d" font-weight="700" text-anchor="start">967</text>
+<text x="272.0" y="121" font-size="22" fill="#172b3d" font-weight="700" text-anchor="start">962</text>
 <text x="272.0" y="142" font-size="13" fill="#4c6275" font-weight="400" text-anchor="start">Contributions</text>
 <rect x="484.0" y="93" width="218.0" height="62" rx="8" fill="#f2f6fa" stroke="none"/>
-<text x="498.0" y="121" font-size="22" fill="#172b3d" font-weight="700" text-anchor="start">209</text>
+<text x="498.0" y="121" font-size="22" fill="#172b3d" font-weight="700" text-anchor="start">208</text>
 <text x="498.0" y="142" font-size="13" fill="#4c6275" font-weight="400" text-anchor="start">Active days</text>
 <rect x="710.0" y="93" width="218.0" height="62" rx="8" fill="#f2f6fa" stroke="none"/>
 <text x="724.0" y="121" font-size="22" fill="#172b3d" font-weight="700" text-anchor="start">1</text>
@@ -22,7 +22,6 @@
 <text x="46.0" y="191" font-size="22" fill="#172b3d" font-weight="700" text-anchor="start">23</text>
 <text x="46.0" y="212" font-size="13" fill="#4c6275" font-weight="400" text-anchor="start">Public repositories</text>
 <text x="32" y="257" font-size="17" fill="#172b3d" font-weight="650" text-anchor="start">Contribution calendar</text>
-<rect x="32" y="315" width="13" height="10" rx="2" fill="#b6e7e0" stroke="none"/>
 <rect x="32" y="328" width="13" height="10" rx="2" fill="#087d70" stroke="none"/>
 <text x="32" y="279" font-size="11" fill="#4c6275" font-weight="400" text-anchor="start">Jan</text>
 <rect x="32" y="341" width="13" height="10" rx="2" fill="#b6e7e0" stroke="none"/>
@@ -399,6 +398,7 @@
 <rect x="916" y="289" width="13" height="10" rx="2" fill="#e6eef4" stroke="none"/>
 <rect x="916" y="302" width="13" height="10" rx="2" fill="#b6e7e0" stroke="none"/>
 <rect x="916" y="315" width="13" height="10" rx="2" fill="#73cbbe" stroke="none"/>
+<rect x="916" y="328" width="13" height="10" rx="2" fill="#e6eef4" stroke="none"/>
 <text x="32" y="400" font-size="17" fill="#172b3d" font-weight="650" text-anchor="start">Contributions by calendar year</text>
 <text x="77" y="455.4" font-size="11" fill="#172b3d" font-weight="600" text-anchor="middle">365</text>
 <rect x="56" y="460.4" width="42" height="18.6" rx="2" fill="#087d70" stroke="none"/>
